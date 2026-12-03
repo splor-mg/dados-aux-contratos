@@ -10,7 +10,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:971bf7c52ab6d68a6af918033802b695d07959fc62702be947904257e0eb453b",
+      "hash": "sha256:f3582c3d973b035a4d3c9ec467ad038b4d8f282e6285f47f9aa6729c5d801786",
       "bytes": 2063244,
       "fields": 12,
       "rows": 6458,
@@ -118,20 +118,26 @@
           },
           {
             "name": "vlr_total_homologado",
-            "type": "string",
+            "type": "number",
             "title": "Valor Total Homologado",
-            "description": ".\n"
+            "description": ".\n",
+            "constraints": {
+              "minimum": 0
+            }
           },
           {
             "name": "vlr_total_atualizado",
-            "type": "string",
+            "type": "number",
             "title": "Valor Total Atualizado",
-            "description": ".\n"
+            "description": ".\n",
+            "constraints": {
+              "minimum": 0
+            }
           }
         ]
       }
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-03T14:00:25"
+  "updated_at": "2026-12-03T20:34:21"
 }
