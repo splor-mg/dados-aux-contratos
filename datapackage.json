@@ -10,8 +10,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:a7e3f8844f1102332c7069a73434496a2fb0bb15379c4fff7200fc3f51c8a4cc",
-      "bytes": 2066962,
+      "hash": "sha256:04b4e074689704a25c0bd8c95e09db9658f7dad63a352f53ea7d9c3d0cc80036",
+      "bytes": 2066960,
       "fields": 12,
       "rows": 6468,
       "dialect": {
@@ -42,7 +42,7 @@
             }
           },
           {
-            "name": "num_contrato_saida",
+            "name": "contrato_saida_num",
             "type": "string",
             "title": "Contrato/Convênio Saída",
             "description": "Número atribuído pelo SIAFI-MG ao contrato/convênio de saída cadastrado no subsistema Rotina Administrativa.\n",
@@ -96,7 +96,7 @@
             }
           },
           {
-            "name": "num_processo_compra",
+            "name": "processo_compra_num",
             "type": "string",
             "title": "Número Processo Compra SIAD",
             "description": "Número de identificação formatado do processo de compra SIAD.\n",
@@ -117,7 +117,7 @@
             }
           },
           {
-            "name": "vlr_total_homologado",
+            "name": "vl_total_homologado",
             "type": "number",
             "title": "Valor Total Homologado",
             "description": ".\n",
@@ -126,7 +126,7 @@
             }
           },
           {
-            "name": "vlr_total_atualizado",
+            "name": "vl_total_atualizado",
             "type": "number",
             "title": "Valor Total Atualizado",
             "description": ".\n",
@@ -139,5 +139,5 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-18T11:08:57"
+  "updated_at": "2026-12-18T13:11:55"
 }
